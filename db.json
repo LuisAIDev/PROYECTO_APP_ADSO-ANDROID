@@ -1,0 +1,25 @@
+{
+  "employees": [
+    {
+      "name": "Luís Orlando Guerra González ",
+      "position": "Desarrollador Full Stack ",
+      "id": "EtZT-gmYWVc"
+    },
+    {
+      "name": "Javier Guerra ",
+      "position": "Ingeniero Ambiental ",
+      "id": "TH01u5h1iv0"
+    },
+    {
+      "name": "Luís Miguel Guerra",
+      "position": "Ingeniero de Sistemas ",
+      "id": "MgRqJBk2SBY"
+    },
+    {
+      "name": "Marcela Gamero ",
+      "position": "ANALISTAS ",
+      "id": "Hg2hSzq4KyI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
